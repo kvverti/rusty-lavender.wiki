@@ -9,6 +9,19 @@ As a simple example, the type of a variable does not need to be specifically sta
 
 The third (current) iteration of Lavender is a strongly typed language, while prior iterations (v1 and v2) were weakly typed.
 
+A few examples of types in Rust are as follows:
+* **Primitive Types**
+  * bool
+  * int
+  * float
+* **User Defined Types**
+  * struct
+  * enum
+* **Trait Types**
+  * impl
+
+
+
 **Associated Items**
 
 A trait declares associated items, which can be one of three things:
