@@ -20,8 +20,18 @@ A few examples of types in Rust are as follows:
 * **Trait Types**
   * impl
 
+## Back to Traits
+Now that we know what types are, let's go back to traits. A type's behavior is defined by the methods that we can call on that type.
+Different types share the same behavior if we are able to call the same methods on all of those types.
 
+Trait definitions are a way to group method signatures and define a set of behaviors.
 
+Below is an example of a trait
+
+## Defining and Implementing Traits
+Traits can be implemented for different types using `impl`
+
+(Temp)
 **Associated Items**
 
 A trait declares associated items, which can be one of three things:
