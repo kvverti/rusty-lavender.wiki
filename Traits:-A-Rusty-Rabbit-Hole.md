@@ -26,7 +26,16 @@ Different types share the same behavior if we are able to call the same methods 
 
 Trait definitions are a way to group method signatures and define a set of behaviors.
 
-Below is an example of a trait
+## Examples
+We can create a trait called `Summary` that defines a function `summarize`:
+`pub trait Summary { fn summarize(&self) -> String; }`
+There are a couple of things to unpack here. 
+1. You might notice that `pub` sounds like an abbreviation of `public`, like the access modifier in Java. In Rust, `pub` is similar; it makes any module, function, or data structure accessible from inside external modules.
+2. Next, you might notice that we are defining a trait called Summary.
+3. Now, we are defining a function called `summarize` that takes a parameter `&self` and returns a String type. The most unfamiliar thing here might be the `&self`, which takes `self` as a shared reference, which cannot be mutated within the body of an object. `self` can also be taken as a value or as a mutable reference. We will run through an example of how this trait would be implemented soon, so you will have a more concrete understanding of what is happening with `self`.
+
+
+Assume we have a struct called `NewsArticle` that has a few Strings: `headline`, `location`, `author`, `content`.
 
 ## Defining and Implementing Traits
 Traits can be implemented for different types using `impl`
@@ -38,9 +47,6 @@ A trait declares associated items, which can be one of three things:
 1. Functions
 2. Types
 3. Constants
-
-
-
 
 
 This information was primarily sourced from the following:
