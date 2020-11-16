@@ -4,8 +4,7 @@ They help define shared behavior amongst types. Essentially, a trait describes a
 Let's quickly talk about what types are.
 
 ## Types
-Every variable, item, and value in a Rust program has a type. Some programming languages are typed (or strongly typed), while others are untyped (or weakly typed). For example, Python and JavaScript are weakly typed, while C++ and Java are strongly typed.
-As a simple example, the type of a variable does not need to be specifically stated in Python (ex: var x = 3 or var x = "type"). In Java, however, types must be specifically stated (ex: int x = 3; or String x = "type";).
+Every variable, item, and value in a Rust program has a type. Some programming languages are typed (or strongly typed), while others are untyped (or weakly typed).
 
 The third (current) iteration of Lavender is a strongly typed language, while prior iterations (v1 and v2) were weakly typed.
 
@@ -19,6 +18,18 @@ A few examples of types in Rust are as follows:
   * enum
 * **Trait Types**
   * impl
+
+### Strong, Weak, Static, and Dynamic Typing
+Strong and Weak Typing refer to how strict the typing of a language is. Static and Dynamic Typing refer to when typing occurs.
+1. Strong Typing: The language will never allow implicit conversions _Ex: Python, Java_
+2. Weak Typing: YYYY _Ex: JavaScript, C/C++_
+1. Dynamic Typing: Language checks types and look for type errors during compile time. _Ex: JavaScript, Python_
+2. Static Typing: Language checks types and looks for type errors during runtime. _Ex: C/C++, Java_
+
+Languages can be either strongly or weakly typed AND dynamically or statically typed.
+Lavender, just like Haskell, is strongly and statically typed.
+
+--> This is a little complicated, might have to make a separate Type wiki.
 
 ## Back to Traits
 Now that we know what types are, let's go back to traits. A type's behavior is defined by the methods that we can call on that type.
