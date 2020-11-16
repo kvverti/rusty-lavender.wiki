@@ -42,7 +42,7 @@ We can create a trait called `Summary` that defines a function `summarize`:
 `pub trait Summary {fn summarize(&self) -> String;}`
 There are a couple of things to unpack here. 
 1. You might notice that `pub` sounds like an abbreviation of `public`, like the access modifier in Java. In Rust, `pub` is similar; it makes any module, function, or data structure accessible from inside external modules.
-2. Next, you might notice that we are defining a trait called Summary.
+2. Next, you might notice that we are defining a trait called `Summary`.
 3. Now, we are defining a function called `summarize` that takes a parameter `&self` and returns a String type. The most unfamiliar thing here might be the `&self`, which takes `self` as a shared reference, which cannot be mutated within the body of an object. `self` can also be taken as a value or as a mutable reference. We will run through an example of how this trait would be implemented soon, so you will have a more concrete understanding of what is happening with `self`.
 
 
