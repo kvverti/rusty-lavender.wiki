@@ -39,7 +39,7 @@ Trait definitions are a way to group method signatures and define a set of behav
 
 ## Examples
 We can create a trait called `Summary` that defines a function `summarize`:
-`pub trait Summary { fn summarize(&self) -> String; }`
+`pub trait Summary {fn summarize(&self) -> String;}`
 There are a couple of things to unpack here. 
 1. You might notice that `pub` sounds like an abbreviation of `public`, like the access modifier in Java. In Rust, `pub` is similar; it makes any module, function, or data structure accessible from inside external modules.
 2. Next, you might notice that we are defining a trait called Summary.
