@@ -29,6 +29,10 @@ Strong and Weak Typing refer to how strict the typing of a language is. Static a
 Languages can be either strongly or weakly typed AND dynamically or statically typed.
 Lavender, just like Haskell, is strongly and statically typed.
 
+We will quickly expand on statically typed languages because that is what is relevant for Lavender.
+The main advantage of a statically typed language is that all type errors are detected at compile time. This will help the user prevent mistakes and allows the compiler to generate more efficient machine code. In Haskell, for example, attempting to evaluate the expression `5 + 'b'` will result in a compile time error as the expression is ill-typed. In JavaScript, a weakly and dynamically typed language the expression will compile and the result will be `5b`.
+In addition, user defined type signatures are also required to be correct
+
 --> This is a little complicated, might have to make a separate Type wiki.
 
 ## Back to Traits
