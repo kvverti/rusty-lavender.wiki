@@ -12,6 +12,7 @@ With this, Cargo, Rust's package manager, should also be installed.
 
 When the installation is complete, restart WSL.
 Now, you will be able to check if everything is correctly installed by typing:
+
 `cargo --version`.
 
 Now that Rust and Cargo are installed, we can get the Lavender code from GitHub and save it in a directory of our choice.
@@ -20,7 +21,9 @@ Before we can write code in Lavender, we must create a build by typing `cargo bu
 
 Here, to see the code in VSCode, we can type `code .` in WSL, which will open VSCode, install the VSCode Remote Extension if it hasn't been installed already, and then open the Lavender folder in VSCode.
 
-To run code in Lavender, simply type `cargo run '[some expression]'`
+To run code in Lavender, simply type
+
+ `cargo run '[some expression]'`
 
 
 There are some known issues with VSCode involving the Remote Extension.
