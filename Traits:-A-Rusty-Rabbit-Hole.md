@@ -43,28 +43,34 @@ Different types share the same behavior if we are able to call the same methods 
 
 Trait definitions are a way to group method signatures and define a set of behaviors.
 
-## Examples
-We can create a trait called `Summary` that defines a function `summarize`:
+## Defining and Implementing Traits (Examples)
+We will use the example given by the Rust Book to understand traits, but we will explain it a little bit differently.
+
+Let us create a trait called `Summary` that defines a function `summarize`:
 `pub trait Summary {fn summarize(&self) -> String;}`
 There are a couple of things to unpack here. 
 1. You might notice that `pub` sounds like an abbreviation of `public`, like the access modifier in Java. In Rust, `pub` is similar; it makes any module, function, or data structure accessible from inside external modules.
 2. Next, you might notice that we are defining a trait called `Summary`.
 3. Now, we are defining a function called `summarize` that takes a parameter `&self` and returns a String type. The most unfamiliar thing here might be the `&self`, which takes `self` as a shared reference, which cannot be mutated within the body of an object. `self` can also be taken as a value or as a mutable reference. We will run through an example of how this trait would be implemented soon, so you will have a more concrete understanding of what is happening with `self`.
 
+Assume we now create a struct called `NewsArticle` that has a few Strings: `headline`, `location`, `author`, `content`.
+We can now implement the `Summary` trait we created earlier on the `NewsArticle` struct:
 
-Assume we have a struct called `NewsArticle` that has a few Strings: `headline`, `location`, `author`, `content`.
+```rust
+impl Summary for NewsArticle {
+    fn summarize(&self) -> String {
+        format!("{}, by {} ({})", self.headline, self.author, self.location)
+    }
+}
+```
 
-## Defining and Implementing Traits
-Traits can be implemented for different types using `impl`
+Let us go through this code line by line.
+Line 1: We use the `impl` keyword to implement the Summary trait for the `NewsArticle` struct.
+Line 2: We must now provide our own custom behavior of the summarize function. Here, we declare the function signature.
+Line 3: Now, we provide our custom behavior. `format!` is a Rust macro (not a function) that concatenates strings. For example, if headline, author, and location were "Rust," "Joe," and "New York," respectively, the result of this macro would be "Rust, by Joe (New York)".
 
-(Temp)
-**Associated Items**
-
-A trait declares associated items, which can be one of three things:
-1. Functions
-2. Types
-3. Constants
-
+The above is just a simple example of how Traits can be used in Rust.
+Traits are used in many parts of Lavender's code!
 
 This information was primarily sourced from the following:
 1. https://doc.rust-lang.org/book/ch10-02-traits.html
