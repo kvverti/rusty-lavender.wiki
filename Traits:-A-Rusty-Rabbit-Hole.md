@@ -22,21 +22,23 @@ A few examples of types in Rust are as follows:
 ### Strong, Weak, Static, and Dynamic Typing
 Strong and Weak Typing refer to how strict the typing of a language is. Static and Dynamic Typing refer to when typing occurs.
 1. Strong Typing: The language will never allow implicit conversions _Ex: Python, Java_
-2. Weak Typing: YYYY _Ex: JavaScript, C/C++_
+2. Weak Typing: The language may sometimes allow implicit conversions _Ex: JavaScript, C/C++_
+
+For a little bit more information, visit: https://www.destroyallsoftware.com/compendium/strong-and-weak-typing?share_key=6b0dd1ec18ab6102
+
 1. Dynamic Typing: Language checks types and look for type errors during compile time. _Ex: JavaScript, Python_
 2. Static Typing: Language checks types and looks for type errors during runtime. _Ex: C/C++, Java_
+
 
 Languages can be either strongly or weakly typed AND dynamically or statically typed.
 Lavender, just like Haskell, is strongly and statically typed.
 
 We will quickly expand on statically typed languages because that is what is relevant for Lavender.
-The main advantage of a statically typed language is that all type errors are detected at compile time. This will help the user prevent mistakes and allows the compiler to generate more efficient machine code. In Haskell, for example, attempting to evaluate the expression `5 + 'b'` will result in a compile time error as the expression is ill-typed. In JavaScript, a weakly and dynamically typed language the expression will compile and the result will be `5b`.
-In addition, user defined type signatures are also required to be correct
-
---> This is a little complicated, might have to make a separate Type wiki.
+The main advantage of a statically typed language is that all type errors are detected at compile time. This will help the user prevent mistakes and allows the compiler to generate more efficient machine code. In Haskell, for example, attempting to evaluate the expression `5 + 'b'` will result in a compile time error as the expression is ill-typed. In JavaScript, a weakly and dynamically typed language, the expression will compile and the result will be `5b`.
+In addition, user defined type signatures are also required to be correct.
 
 ## Back to Traits
-Now that we know what types are, let's go back to traits. A type's behavior is defined by the methods that we can call on that type.
+Now that we have some understanding of what types are, let's go back to traits. A type's behavior is defined by the methods that we can call on that type.
 Different types share the same behavior if we are able to call the same methods on all of those types.
 
 Trait definitions are a way to group method signatures and define a set of behaviors.
