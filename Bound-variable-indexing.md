@@ -9,7 +9,7 @@ and in calculating the order of parameters for
 
 ```
 'a -> 'b
-```.
+```
 
 ### Current Plan
 
